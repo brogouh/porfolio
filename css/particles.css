@@ -1,0 +1,23 @@
+/* ========================================
+   PARTICLES.CSS - Styles pour les particules JS
+   ======================================== */
+
+/* Container des particules */
+#particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-color: #0a0a0a;
+}
+
+/* Canvas des particules */
+#particles canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
